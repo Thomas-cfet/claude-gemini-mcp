@@ -1,0 +1,12 @@
+# Ne jamais commiter de vraie configuration ni de clé API
+claude_desktop_config.json
+*.env
+.env*
+*secret*
+*cle*.txt
+
+# Fichiers générés par Gemini
+Gemini/
+*.wav
+*.mp3
+*.mp4
