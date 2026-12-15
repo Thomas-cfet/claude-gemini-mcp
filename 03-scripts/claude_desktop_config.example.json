@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "gemini": {
+      "command": "npx",
+      "args": ["-y", "github:mnthe/gemini-mcp-server"],
+      "env": {
+        "GEMINI_API_KEY": "COLLEZ_VOTRE_CLE_ICI",
+        "GOOGLE_GENAI_USE_VERTEXAI": "false",
+        "GEMINI_ENABLE_CONVERSATIONS": "true",
+        "GEMINI_IMAGE_OUTPUT_DIR": "C:\\Users\\VOTRE_NOM\\Documents\\Gemini\\images",
+        "GEMINI_SPEECH_OUTPUT_DIR": "C:\\Users\\VOTRE_NOM\\Documents\\Gemini\\audio",
+        "GEMINI_MUSIC_OUTPUT_DIR": "C:\\Users\\VOTRE_NOM\\Documents\\Gemini\\musique",
+        "GEMINI_VIDEO_OUTPUT_DIR": "C:\\Users\\VOTRE_NOM\\Documents\\Gemini\\videos"
+      }
+    }
+  }
+}
